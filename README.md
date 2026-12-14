@@ -3,7 +3,7 @@
 
 ## Question 1
 Albania ranks: I1 = 42, I2 = 37, I3 = 37
-
+In my view, adding an indicator changed the countries' ranks more than changing the formula, because a new indicator gives a new angle on a country's performance, so some ranks improve while others fall. For example, Chile ranked 11th under both I1 and I2, but 15th under I3, a fall of 4 places. The correlations of female labour force participation with the other indicators are close to zero (mostly −0.07 to 0.13), so it does not move strongly with them and is a separate indicator. However, a change in rank does not necessarily mean a country's actual performance has changed; it can happen only because of the measurement method.
 
 ## Question 2
 Least correlated indicator: lfp_female
