@@ -7,7 +7,7 @@ In my view, adding an indicator changed the countries' ranks more than changing 
 
 ## Question 2
 Least correlated indicator: lfp_female
-
+Including female labour force participation in an index can change countries' ranks, because it differs from the other indicators and affects countries' overall scores. Pakistan's profile stands out: its female LFP score (0.24) is much lower than its GDP, life expectancy and under-5 mortality scores (0.61 to 0.74), and it is the lowest among my six countries. I used small multiples, which make it easy to see one country's strengths and weaknesses, but the separate panels make it harder to compare one indicator between two countries.
 
 ## Question 3
 Base year: 1990
