@@ -17,3 +17,4 @@ The log-axis panel (b) is better for understanding growth, because equal slopes 
 ## Question 4
 Doubling year: 1970
 SD of log GDP per capita: 0.83 (1950), 1.24 (2022)
+My six countries diverged rather than converged: the standard deviation of log GDP per capita rose from 0.83 in 1950 to 1.24 in 2022. The world as a whole also diverged, from 0.94 to 1.27. Figure 4b shows how long each country took to double its income and which countries grew slowly, which is not so clear in Figure 4a. Chad took the longest (60 years, doubling in 2010), while Albania took only 20 years (1970). However, it is not right to draw conclusions about the whole world from only six countries, because this is a small sample and economic conditions in other countries may be different.
