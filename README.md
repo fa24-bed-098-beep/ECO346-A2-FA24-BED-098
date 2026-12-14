@@ -12,7 +12,7 @@ Including female labour force participation in an index can change countries' ra
 ## Question 3
 Base year: 1990
 Average annual growth: 2.91%
-
+The log-axis panel (b) is better for understanding growth, because equal slopes show equal percentage growth, which makes growth rates easy to compare. I chose 1990 as the base year because it marks the end of the communist period in Albania. If the base year were 1950, the index values would be larger, because income in 1950 was lower than in 1990, and dividing by a smaller number gives a higher index. In the last five years, the green dashed HP trend continues to 2022, while the orange moving average stops at 2020. This is because the centred moving average needs two years of data ahead, which are not available for 2021 and 2022.
 
 ## Question 4
 Doubling year: 1970
